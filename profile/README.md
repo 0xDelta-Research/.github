@@ -30,6 +30,8 @@ exactly how they worked — the tooling, the infrastructure, the mistakes.
 
 | Report | Focus |
 |---|---|
+| [Fake DocuSign / DANFE-NFe phishing delivering an HVNC Windows backdoor](https://0xdelta.org/blog/blue-team/malware-analysis-reverse-engineering/hvnc-windows-backdoor/) | Malware Analysis |
+| [Hardcoded app key — unauthenticated remote config exposure & data poisoning](https://0xdelta.org/blog/red-team/offensive-techniques/hardcoded-app-key-remote-config-data-poisoning-1/) | Offensive Techniques |
 | [Dissecting IDOR — hidden resources still reachable through the API](https://0xdelta.org/blog/red-team/web-security/dissecting-idor/) | Web Security |
 | [ValleyRAT via trojanized DingTalk downloader](https://0xdelta.org/blog/blue-team/malware-analysis-reverse-engineering/valleyrat/) | Malware Analysis |
 | [UpCrypter loader delivering XWorm V5.6 RAT](https://0xdelta.org/blog/blue-team/malware-analysis-reverse-engineering/xworm-ucrypter-rat/) | Malware Analysis |
